@@ -1,4 +1,0 @@
-[checker]
-max_line_length = 100
-extensions = [".py", ".js", ".html", ".css"]
-exclude = [".git", ".venv", "venv", "__pycache__", "node_modules", "build", "dist", ".pytest_cache"]
