@@ -1,0 +1,8 @@
+repos:
+  - repo: local
+    hooks:
+      - id: style-checker
+        name: Style Checker
+        entry: python -m style_checker check .
+        language: system
+        pass_filenames: false
